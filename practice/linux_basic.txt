@@ -1,0 +1,12 @@
+mkdir make new folder
+touch make new files on which wwe can work
+rm it removes files not folders
+nano it allow to edit files
+cd allow to navigate through system
+cd .. allow to come back from folder
+dir tells you about current directory
+pwd tells you current location of you in directory
+what mistakes i have done today
+i have tried to remove directories using rm function
+
+
